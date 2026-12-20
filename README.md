@@ -1,8 +1,14 @@
 # TNT
 
-SSH-native terminal chat. One shared room, a Vim-style modal interface, and
-anonymous access by default. The server is a single C daemon that speaks SSH
-directly, so any `ssh` client is a full client.
+[![CI](https://github.com/m1ngsama/TNT/actions/workflows/ci.yml/badge.svg)](https://github.com/m1ngsama/TNT/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+SSH-native terminal chat. Anonymous access by default, a lobby plus named
+rooms, and plain typing with `/` commands, or Vim keys with `/vim`. The server
+is a single C daemon that speaks SSH directly, so any `ssh` client is a full
+client.
+
+![An SSH session in TNT: picking a nickname, sending a message, then /help, /last and /search](docs/images/tnt-chat.webp)
 
 Reference documentation ships as manual pages and is installed with the
 binaries:
