@@ -13,7 +13,7 @@ Output demos/tnt-lifecycle.gif
 Require ssh
 
 Set Shell "bash"
-Set FontSize 28
+Set FontSize 26
 Set Width 1200
 Set Height 720
 Set Theme "Catppuccin Mocha"
@@ -26,33 +26,27 @@ Type "STATE_DIR=$(mktemp -d /tmp/tnt-vhs.XXXXXX); PORT=22333; TNT_LANG=en ./tnt 
 Show
 
 Type "ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o LogLevel=ERROR -p $PORT demo@127.0.0.1" Enter
-Sleep 1s
+Sleep 1200ms
 Type "demo" Enter
-Sleep 1s
+Sleep 1200ms
 Type "hello from TNT" Enter
-Sleep 800ms
+Sleep 900ms
+Type "/help" Enter
+Sleep 2500ms
 Escape
-Sleep 500ms
-Type ":help" Enter
-Sleep 2s
-Type "q"
 Sleep 600ms
-Type ":last 5" Enter
-Sleep 2s
-Type "q"
+Type "/last 5" Enter
+Sleep 2500ms
+Escape
 Sleep 600ms
-Type ":search TNT" Enter
-Sleep 2s
-Type "q"
+Type "/search TNT" Enter
+Sleep 2500ms
+Escape
 Sleep 600ms
-Type "i"
-Sleep 300ms
 Type "/me ships terminal chat over SSH" Enter
-Sleep 2s
-Ctrl+C
-Sleep 300ms
-Ctrl+C
-Sleep 1s
+Sleep 2000ms
+Type "/q" Enter
+Sleep 1200ms
 
 Hide
 Type "kill $TNT_PID >/dev/null 2>&1; rm -rf $STATE_DIR; clear" Enter
